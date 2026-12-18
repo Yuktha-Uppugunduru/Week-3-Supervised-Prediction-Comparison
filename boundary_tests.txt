@@ -1,0 +1,11 @@
+test_duplicate_rows_supported (test_boundaries.BoundaryTests.test_duplicate_rows_supported) ... ok
+test_empty_training_data_rejected (test_boundaries.BoundaryTests.test_empty_training_data_rejected) ... ok
+test_negative_query_supported (test_boundaries.BoundaryTests.test_negative_query_supported) ... ok
+test_non_numeric_or_infinite_query_rejected (test_boundaries.BoundaryTests.test_non_numeric_or_infinite_query_rejected) ... ok
+test_single_training_row_supported (test_boundaries.BoundaryTests.test_single_training_row_supported) ... ok
+test_zero_query_supported (test_boundaries.BoundaryTests.test_zero_query_supported) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.010s
+
+OK

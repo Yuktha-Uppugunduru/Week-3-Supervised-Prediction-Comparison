@@ -1,0 +1,27 @@
+WEEK 03 - REGRESSION RESULTS
+==================================
+Dataset: self-created synthetic teaching data (15 rows)
+Feature: x = fictional input measurement (numeric)
+Target: y = fictional response value (numeric)
+Split: 60% train / 20% validation / 20% held-out test
+
+Validation metrics (lower MAE/RMSE is better; higher R2 is better):
+  Dummy Regressor (mean): MAE=24.2852, RMSE=25.4479, R2=-0.5169
+  Linear Regression: MAE=1.6632, RMSE=1.9922, R2=0.9907
+  Polynomial Regression (degree=2): MAE=0.0831, RMSE=0.0899, R2=1.0000
+
+Selected model by validation RMSE: Polynomial Regression (degree=2)
+Held-out test metrics:
+  MAE=0.0617
+  RMSE=0.0697
+  R2=1.0000
+Held-out predictions:
+  x=10.0: actual=34.20, predicted=34.30
+  x=12.0: actual=45.10, predicted=45.13
+  x=1.0: actual=4.20, predicted=4.26
+
+Observation: the polynomial model can represent curvature that a straight
+line cannot; the dummy model is a baseline that predicts the training mean.
+Regression produces a numeric value because its target is continuous.
+Limit: this tiny synthetic dataset is fictional and is only for learning;
+it does not represent a real deployment or establish external accuracy.

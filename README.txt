@@ -1,0 +1,1 @@
+These PNGs are readable, terminal-style captures rendered from the actual text outputs saved in ../outputs/. They are not photographs of a live terminal window. The corresponding raw outputs are retained in the outputs folder.

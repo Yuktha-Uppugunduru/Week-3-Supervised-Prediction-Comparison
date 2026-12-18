@@ -1,0 +1,14 @@
+WEEK 03 - WALKTHROUGH OUTPUT
+==================================
+Input rows: 5
+Input feature x: [1.0, 2.0, 3.0, 4.0, 5.0]
+Numeric target y: [2.1, 4.0, 6.2, 8.1, 10.2]
+Learned slope: 2.0300
+Learned intercept: 0.0300
+Predictions: [np.float64(2.06), np.float64(4.09), np.float64(6.12), np.float64(8.15), np.float64(10.18)]
+Training MAE: 0.0560
+Prediction for x=6: 12.210
+
+Observation: the fitted line captures the near-linear pattern in this
+small example. Training error is not an unbiased estimate of future
+performance because these same rows were used to fit the model.

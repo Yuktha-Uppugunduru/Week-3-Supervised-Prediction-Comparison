@@ -1,0 +1,44 @@
+WEEK 03 - CLASSIFICATION RESULTS
+======================================
+Dataset: scikit-learn built-in Wine dataset
+Rows: 178 | Features: 13 | Classes: 3
+Features: alcohol, malic_acid, ash, alcalinity_of_ash, magnesium, total_phenols, flavanoids, nonflavanoid_phenols, proanthocyanins, color_intensity, hue, od280/od315_of_diluted_wines, proline
+Target: wine cultivar category (0, 1, or 2)
+Split: 60% train / 20% validation / 20% held-out test (stratified)
+
+Validation accuracy:
+  Logistic Regression: 1.0000
+  KNN (k=5): 0.9722
+  SVM (RBF): 0.9722
+
+Selected model: Logistic Regression
+Held-out test accuracy: 0.9722
+
+Held-out confusion matrix (rows=true, columns=predicted):
+[[12  0  0]
+ [ 0 14  0]
+ [ 0  1  9]]
+
+Held-out classification report:
+              precision    recall  f1-score   support
+
+     class_0       1.00      1.00      1.00        12
+     class_1       0.93      1.00      0.97        14
+     class_2       1.00      0.90      0.95        10
+
+    accuracy                           0.97        36
+   macro avg       0.98      0.97      0.97        36
+weighted avg       0.97      0.97      0.97        36
+
+Example held-out predictions (first 5):
+  Example 1: actual=class_0, predicted=class_0
+  Example 2: actual=class_2, predicted=class_1
+  Example 3: actual=class_0, predicted=class_0
+  Example 4: actual=class_1, predicted=class_1
+  Example 5: actual=class_1, predicted=class_1
+
+Observation: validation scores can differ because each algorithm separates
+the classes differently. Scaling is important for distance/margin-based
+models such as KNN and SVM because feature units and magnitudes vary.
+Limit: this is a teaching dataset; results do not establish performance
+on unrelated real-world wine or production data.
